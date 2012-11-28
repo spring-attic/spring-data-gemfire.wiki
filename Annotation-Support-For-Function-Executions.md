@@ -1,3 +1,11 @@
 Spring Data GemFire 1.3.0 introduces annotation support to simplify working with [GemFire Function Execution](http://pubs.vmware.com/vfabricNoSuite/topic/com.vmware.vfabric.gemfire.7.0/developing/function_exec/chapter_overview.html). GemFire provides classes to implement and register Functions deployed to cache servers that may be invoked remotely by member applications, typically cache clients. Function execution may occur in parallel, distributed among multiple servers, or may be targeted to a single server. A Function execution may be also be targeted to a region. 
 
-GemFire's native function execution framework provides APIs to support remote execution within various defined scopes (region, member groups, servers, etc.), and the aggregation of results but requires a lot of boilerplate code to do so. Spring Data GemFire uses annotations to allow developers to write POJOs that implement business logic and invoke functions via declared interfaces.  
+GemFire's native function execution framework provides APIs to support remote execution within various defined scopes (region, member groups, servers, etc.), and the aggregation of results but requires a lot of boilerplate code to do so. Spring Data GemFire provides annotations to hide the boilerplate and allow developers to write POJOs that implement business logic for functions and to invoke these functions via declared interfaces.
+
+## Implementation vs Execution
+
+There are two primary concerns to address. First is the function implementation which must interact with the [FunctionContext](http://www.vmware.com/support/developer/vfabric-gemfire/700-api/com/gemstone/gemfire/cache/execute/FunctionContext.html) to obtain the invocation arguments, the [ResultsSender](http://www.vmware.com/support/developer/vfabric-gemfire/700-api/com/gemstone/gemfire/cache/execute/ResultSender.html) and so on. The function typically has access to the Cache and or Region. The function is typically registered with the [FunctionService](http://www.vmware.com/support/developer/vfabric-gemfire/700-api/com/gemstone/gemfire/cache/execute/FunctionService.html) under a unique Id. 
+
+The application invoking a function does not depend on the implementation. To do this, the application instantiates an [Execution](http://www.vmware.com/support/developer/vfabric-gemfire/700-api/com/gemstone/gemfire/cache/execute/Execution.html) providing the function ID, invocation arguments, the scope ( 
+
+  
