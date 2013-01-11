@@ -40,7 +40,8 @@ The method's return type must be void or a type that may be serialized (either j
 ## Server Side Annotations
 
 A POJO targeted for functions uses annotations as illustrated by the following example:
-
+     
+     @Component
      public class MyFunctions {
 
             @GemfireFunction
@@ -59,9 +60,82 @@ A POJO targeted for functions uses annotations as illustrated by the following e
             }
      } 
 
+These annotations enable the Spring container to create a [PojoFunctonWrapper](https://github.com/SpringSource/spring-gemfire/blob/master/src/main/java/org/springframework/data/gemfire/function/PojoFunctionWrapper.java) for each method annotated with @GemfireFunction.  If the POJO declares multiple functions, each wrapper references the same instance along with the method name which is invoked via reflection. The container must create the instance and inject it into each wrapper instance. 
+
+* NOTE: The POJO must itself be a Spring Bean, indicated in the above example with the @Component class annotation. This has an added advantage that, since it shares an application context with GemFire components, it is possible to inject the Cache or existing Regions as members that may be accessed by the function.*  
+
+Once the wrapper class is created, it is registered with the FunctionService. The name of the function, by convention is the same as the method name, if no value is provided by @GemfireFunction. Note that this annotation also provides configuration attributes, 'HA' and 'optimizedForWrite' which are set as properties in the function wrapper. If the method's return type is void, then the 'hasResult' property is automatically set to false. Otherwise it is true.  
+
+The PojoFunctionWrapper implements Function and binds the method parameters and invokes the target method in its execute() method. It also sends the method's return value using the ResultSender. If the return type is a Collection or Array, the ResultSender.sendResult() will be invoked for each item. If you need to directly control the ResultSender, provide the FunctionContext to the method.  
+
+In accordance with Spring standards, server side annotations must be explicitly enabled. This may be done in XML:
+   
+       <gfe:annotation-driven/>
+
+Or in Java Config:
+
+       @EnableGemfireFunctions
+
+## Client Side Requirements
+
+A process invoking a remote function needs to specify calling arguments, a function Id, the target (onRegion, onServers, onServer, onMember, onMembers) and optionally a Filter set. In theory, all that is required is an interface definition supported by annotations. 
+
+Using Spring's [ProxyFactory](http://static.springsource.org/spring/docs/3.1.x/javadoc-api/org/springframework/aop/framework/ProxyFactory.html), the container can create a dynamic proxy for any defined interface which will use the FunctionService to create an Execution, invoke the execution and coerce the results to a defined return type, if necessary.  
+
+This technique follows Spring's classic [remoting](http://static.springsource.org/spring/docs/3.1.x/spring-framework-reference/htmlsingle/spring-framework-reference.html#remoting) capabilities, such as [RmiProxyFactoryBean](http://static.springsource.org/spring/docs/3.1.x/javadoc-api/org/springframework/remoting/rmi/RmiProxyFactoryBean.html) or [HttpInvokerProxyFactoryBean](http://static.springsource.org/spring/docs/3.1.x/javadoc-api/org/springframework/remoting/httpinvoker/HttpInvokerProxyFactoryBean.html). In this case a single interface definition may map to multiple function executions - one corresponding to each method. 
+
+## Client Side Function Execution
+
+Using annotated interfaces to generate a dynamic proxy is very similar to the way [Spring Data Repositories ](http://blog.springsource.org/2011/02/10/getting-started-with-spring-data-jpa/) work. In fact, this follows the same approach. Annotated interfaces are discovered using Spring's classpath scanning mechanism. Any types that match the scanner's criteria (e.g., package name, etc) are automatically proxied using the [GemfireFunctionProxyFactoryBean](https://github.com/SpringSource/spring-gemfire/blob/master/src/main/java/org/springframework/data/gemfire/function/execution/GemfireFunctionProxyFactoryBean.java). Instances of this class are injected with an implementation of [GemfireFunctionOperations](https://github.com/SpringSource/spring-gemfire/blob/master/src/main/java/org/springframework/data/gemfire/function/execution/GemfireFunctionOperations.java). There are specialized implementations for "onRegion" functions to handle Filters, etc. but the strategy is essentially the same. GemFireFunctionOperations are realized by specialized template classes, such as [GemfireOnRegionFunctionTemplate](https://github.com/SpringSource/spring-gemfire/blob/master/src/main/java/org/springframework/data/gemfire/function/execution/GemfireOnRegionFunctionTemplate.java) that each extend from [AbstractFunctionTemplate](https://github.com/SpringSource/spring-gemfire/blob/master/src/main/java/org/springframework/data/gemfire/function/execution/AbstractFunctionTemplate.java) where the actual invocation is done. 
+
+*NOTE: These template classes may be used directly without annotations or proxy interfaces and do not require the Function to be registered.*
+
+## Client Side Annotations
+
+To support client side function execution, the following annotations are provided: @OnRegion, @OnServer, @OnServers, @OnMember, @OnMembers. These correspond to the different template types and also to the Execution implementations provided GemFire's [FunctionService](http://www.vmware.com/support/developer/vfabric-gemfire/700-api/com/gemstone/gemfire/cache/execute/FunctionService.html) and each exposes the appropriate attributes. Also each annotation provides an optional 'resultCollector' attribute which is the name of a Spring bean implementing ResultCollector to use for the execution. 
+
+*NOTE: The proxied interface binds all declared methods to the same execution configuration. Although it is expected that single method interfaces will be common, all methods in the interface are backed by the same proxy instance and therefore the same template instance. 
+
+Here are some examples:
+
+       @OnRegion(region="someRegion", resultCollector="myCollector")
+       public interface FunctionExecution {
+            @FunctionId("function1")
+            public String doIt(String s1, int i2);
+            public String getString(Object arg1, @Filter Set<Object> keys) ;
+       }
+
+Note the @FunctionId annotation is optional. By convention the method name will be the function id. Also the @Filter annotation may be provided to invoke the function with a filter. 
+
+      @OnServer(id="testClientOnServerFunction",pool="gemfirePool",resultCollector="myResultCollector")
+      public interface ServerFunctions {
+           ...
+      }
+
+If an 'id' is specified, it will be the id of the Proxy. Normally, it is a generated name. Other object references are the bean ids. In the above example 'myResultCollector' is a registered Spring bean.
+
+Again, these annotations must be explicitly enabled in XML:
+
+     <gfe-data:function-executions base-package="org.example.myapp.functions"/>
 
 
+Or in Java: 
 
+      @EnableGemfireFunctionExecutions(basePackages = "org.example.myapp.functions")
+
+
+The interface is injected into an application class:
+
+     @Component
+     public class MyApp {
+         
+        @Autowired FunctionExecution functionExecution;
+        
+        public void doSomething() {
+             functionExecution.doIt("hello", 123);
+        }
+
+     }
  
 
   
