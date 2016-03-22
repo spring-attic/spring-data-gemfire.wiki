@@ -10,7 +10,7 @@ Generally, a person can determine the version of GemFire on which SDG depends si
 
 However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 
-| Spring Data GemFire | Current       | GemFire |
+| Spring Data GemFire | Latest       | GemFire |
 |---------------------|---------------| --------|
 | 1.0.x               | 1.0.1.RELEASE | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
 | 1.1.x               | 1.1.2.RELEASE | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
