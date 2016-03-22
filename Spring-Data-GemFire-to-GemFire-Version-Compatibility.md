@@ -10,18 +10,20 @@ Generally, a person can determine the version of GemFire on which SDG depends si
 
 However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 
-| Spring Data GemFire | GemFire |
-|---------------------|---------|
-| 1.0.x               | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
-| 1.1.x               | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
-| 1.2.x               | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) |
-| 1.3.x               | [7.0.1](https://github.com/spring-projects/spring-data-gemfire/blob/1.3.x/gradle.properties#L3) |
-| 1.4.x               | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) |
-| 1.5.x               | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) |
-| **1.6.x**           | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
-| **1.7.x**           | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
-| **1.8.x**           | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
+| Spring Data GemFire | Current       | GemFire |
+|---------------------|---------------| --------|
+| 1.0.x               | 1.0.1.RELEASE | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
+| 1.1.x               | 1.1.2.RELEASE | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
+| 1.2.x               | 1.2.2.RELEASE | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) |
+| 1.3.x               | 1.3.4.RELEASE | [7.0.1](https://github.com/spring-projects/spring-data-gemfire/blob/1.3.x/gradle.properties#L3) |
+| 1.4.x               | 1.4.6.RELEASE | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) |
+| 1.5.x               | 1.5.4.RELEASE | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) |
+| **1.6.x**           | 1.6.2.RELEASE | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
+| **1.7.x**           | 1.7.4.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
+| **1.8.x**           | 1.8.0.RC1     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
 
 The SDG version in **bold** are still supported and maintained; all other versions have reached their EOL.
+
+It should also be noted that the SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "service release".  A "service" release occurs only after a particular version reaches final GA (i.e./e.g. 1.7.0,.RELEASE) and consists primarily of minor enhancements and bug fixes for that particular release line/version (e.g. 1.7.x).  A version through the following milestones (e.g.): 1.7.0.M1, 1.7.0.RC1, 1.7.0.RELEASE, 1.7.1.RELEASE, 1.7.2.RELEASE, ...
 
 Thanks!
