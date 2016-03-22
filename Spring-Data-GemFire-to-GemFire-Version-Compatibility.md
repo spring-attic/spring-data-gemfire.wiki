@@ -1,0 +1,27 @@
+Many people ask...
+
+> "What version of _Spring Data GemFire_ works with what version of _GemFire_?"
+
+In the past, SDG (1.4 & earlier) tried to maintain backwards compatibility with multiple, simultaneous _GemFire_ versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
+
+So, to avoid introducing smelly, complex code (e.g. Reflection, etc) in SDG to maintain backwards compatibility between several simultaneous GemFire versions, SDG now fixes it's version of the _GemFire_ driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
+
+Generally, a person can determine the version of GemFire on which SDG depends simply by looking at the [gradle.properties](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) file in the [source repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version of SDG (e.g. [1.7.4.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.4.RELEASE/gradle.properties#L4)).
+
+However, for convenience, I have listed the SDG to GemFire Versions here...
+
+| Spring Data GemFire | GemFire |
+|---------------------|---------|
+| 1.0.x               | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
+| 1.1.x               | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
+| 1.2.x               | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) |
+| 1.3.x               | [7.0.1](https://github.com/spring-projects/spring-data-gemfire/blob/1.3.x/gradle.properties#L3) |
+| 1.4.x               | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) |
+| 1.5.x               | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) |
+| **1.6.x**           | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
+| **1.7.x**           | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
+| **1.8.x**           | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
+
+The SDG version in **bold** are still supported and maintained; all other versions have reached their EOL.
+
+Thanks!
