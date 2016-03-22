@@ -8,7 +8,7 @@ So, to avoid introducing smelly, complex code (e.g. Reflection, etc) in SDG to m
 
 Generally, a person can determine the version of GemFire on which SDG depends simply by looking at the [gradle.properties](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) file in the [source repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version of SDG (e.g. [1.7.4.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.4.RELEASE/gradle.properties#L4)).
 
-However, for convenience, I have listed the SDG to GemFire Versions here...
+However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 
 | Spring Data GemFire | GemFire |
 |---------------------|---------|
