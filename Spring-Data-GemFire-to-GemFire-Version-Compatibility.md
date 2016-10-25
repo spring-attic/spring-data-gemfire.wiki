@@ -25,7 +25,7 @@ However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 
 > SDG versions in **bold** are still supported and maintained; all other versions have reached their EOL.
 
-> _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.5, ... 4.2.5) in that series will work with SDG.
+> _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that series will work with SDG.
 
 It should also be noted that the SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "service release".  A "service" release occurs only after a particular version reaches final GA (i.e./e.g. 1.7.0,.RELEASE) and consists primarily of minor enhancements and bug fixes for that particular release line/version (e.g. 1.7.x).  A version through the following milestones (e.g.): 1.7.0.M1, 1.7.0.RC1, 1.7.0.RELEASE, 1.7.1.RELEASE, 1.7.2.RELEASE, ...
 
