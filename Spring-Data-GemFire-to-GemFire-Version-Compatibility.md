@@ -19,9 +19,9 @@ However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 | 1.4.x               | 1.4.6.RELEASE | 3.2.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) |
 | 1.5.x               | 1.5.4.RELEASE | 4.0.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) |
 | 1.6.x               | 1.6.2.RELEASE    | 4.0.x.RELEASE | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
-| **1.7.x**           | **1.7.4.RELEASE** | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
-| **1.8.x**           | **1.8.2.RELEASE** | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
-| **1.9.x**           | **1.9.0.M1** | 4.2.x.RELEASE     | [8.2.1](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) |
+| **1.7.x**           | **1.7.6.RELEASE** | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
+| **1.8.x**           | **1.8.4.RELEASE** | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
+| **1.9.x**           | **1.9.0.M1** | 4.3.x.RELEASE     | [8.2.1](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) |
 
 > SDG versions in **bold** are still supported and maintained; all other versions have reached their EOL.
 
