@@ -25,6 +25,8 @@ However, for convenience, I have listed the SDG to _GemFire_ versions here...
 
 > SDG versions in **bold** are still supported and maintained; all other versions have reached their EOL.
 
+> For more details about SD Release Trains, see [here](https://github.com/spring-projects/spring-data-commons/wiki) (nav column to the right).
+
 > _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that series will work with SDG.
 
 It should also be noted that SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular version reaches final GA (e.g. `1.8.0.RELEASE`).  A SR consists primarily of minor enhancements and bug fixes for that particular release version (e.g. `1.8.1.RELEASE`).  A series of release versions progress from 1 or more milestones (usually only 1) through several Service Releases: `1.7.0.M1`, `1.7.0.RC1`, `1.7.0.RELEASE`, `1.7.1.RELEASE`, `1.7.2.RELEASE`, ..., `1.7.6.RELEASE`.
@@ -52,6 +54,7 @@ Then, it becomes a simple matter to define a SD module dependency...
   <groupId>org.springramework.data</groupId>
   <artifactId>spring-data-gemfire</artifactId>
 </dependency>
+```
 
 No version required.
 
