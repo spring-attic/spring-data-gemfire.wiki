@@ -10,18 +10,18 @@ Generally, a person can determine the version of GemFire on which SDG depends si
 
 However, for convenience, I have listed the SDG to _GemFire_ Versions here...
 
-| Spring Data GemFire | Latest        | Spring Framework | GemFire |
-|---------------------|---------------| -----------------|---------|
-| 1.0.x               | 1.0.1.RELEASE | 3.0.x.RELEASE    | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
-| 1.1.x               | 1.1.2.RELEASE | 3.1.x.RELEASE    | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
-| 1.2.x               | 1.2.2.RELEASE | 3.1.x.RELEASE    | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) |
-| 1.3.x               | 1.3.4.RELEASE | 3.2.x.RELEASE    | [7.0.1](https://github.com/spring-projects/spring-data-gemfire/blob/1.3.x/gradle.properties#L3) |
-| 1.4.x               | 1.4.6.RELEASE | 3.2.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) |
-| 1.5.x               | 1.5.4.RELEASE | 4.0.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) |
-| 1.6.x               | 1.6.2.RELEASE    | 4.0.x.RELEASE | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
-| **1.7.x**           | **1.7.6.RELEASE** | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) |
-| **1.8.x**           | **1.8.4.RELEASE** | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) |
-| **1.9.x**           | **1.9.0.M1** | 4.3.x.RELEASE     | [8.2.1](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) |
+| Spring Data GemFire | Latest        | Spring Framework | GemFire | SD Release Train |
+|---------------------|---------------| -----------------|---------|------------------|
+| 1.0.x               | 1.0.1.RELEASE | 3.0.x.RELEASE    | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) | NA |
+| 1.1.x               | 1.1.2.RELEASE | 3.1.x.RELEASE    | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) | NA |
+| 1.2.x               | 1.2.2.RELEASE | 3.1.x.RELEASE    | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) | NA |
+| 1.3.x               | 1.3.4.RELEASE | 3.2.x.RELEASE    | [7.0.1](https://github.com/spring-projects/spring-data-gemfire/blob/1.3.x/gradle.properties#L3) | NA |
+| 1.4.x               | 1.4.6.RELEASE | 3.2.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.4.x/gradle.properties#L4) | [Dijkstra](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Dijkstra) |
+| 1.5.x               | 1.5.4.RELEASE | 4.0.x.RELEASE    | [7.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/1.5.x/gradle.properties#L4) | [Evans](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Evans) |
+| 1.6.x               | 1.6.2.RELEASE    | 4.0.x.RELEASE | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) | [Fowler](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Fowler) |
+| **1.7.x**           | **1.7.6.RELEASE** | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L3) | [Gosling](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Gosling) |
+| **1.8.x**           | **1.8.4.RELEASE** | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.0.RC1/gradle.properties#L4) | [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) |
+| **1.9.x**           | **1.9.0.M1** | 4.3.x.RELEASE     | [8.2.1](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) |
 
 > SDG versions in **bold** are still supported and maintained; all other versions have reached their EOL.
 
