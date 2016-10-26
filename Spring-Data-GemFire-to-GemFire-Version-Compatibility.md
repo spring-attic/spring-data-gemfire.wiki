@@ -4,7 +4,7 @@ Many people ask...
 
 In the past, _Spring Data GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
 
-So, to avoid introducing smelly, complex code (e.g. Reflection, etc) in SDG to maintain backwards compatibility between several simultaneous GemFire versions, SDG now fixes it's version of the _GemFire_ driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
+So, to avoid introducing smelly, complex code (e.g. Reflection) in SDG to maintain backwards compatibility between several simultaneous GemFire versions, SDG now fixes it's version of the _GemFire_ driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
 
 Generally, a person can determine the version of GemFire on which SDG depends simply by looking at the [gradle.properties](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L4) file in the [source repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version of SDG (e.g. [1.7.4.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.4.RELEASE/gradle.properties#L4)).
 
