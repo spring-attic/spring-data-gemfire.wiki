@@ -2,7 +2,7 @@ Many people ask...
 
 > "What version of GemFire does _Spring Data GemFire_ depend on or pull in?"
 
-In the past, SDG (1.4 & earlier) tried to maintain backwards compatibility with multiple, simultaneous _GemFire_ versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
+In the past, _Spring Data GemFire_ (SDG) *1.4* & earlier tried to maintain backwards compatibility with multiple, simultaneous _GemFire_ versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
 
 So, to avoid introducing smelly, complex code (e.g. Reflection, etc) in SDG to maintain backwards compatibility between several simultaneous GemFire versions, SDG now fixes it's version of the _GemFire_ driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
 
