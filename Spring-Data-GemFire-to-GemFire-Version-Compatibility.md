@@ -27,6 +27,20 @@ However, for convenience, I have listed the SDG to _GemFire_ versions here...
 
 > _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that series will work with SDG.
 
-It should also be noted that the SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "service release".  A "service" release occurs only after a particular version reaches final GA (i.e./e.g. 1.7.0,.RELEASE) and consists primarily of minor enhancements and bug fixes for that particular release line/version (e.g. 1.7.x).  A version through the following milestones (e.g.): 1.7.0.M1, 1.7.0.RC1, 1.7.0.RELEASE, 1.7.1.RELEASE, 1.7.2.RELEASE, ...
+It should also be noted that SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular version reaches final GA (e.g. `1.8.0.RELEASE`).  A SR consists primarily of minor enhancements and bug fixes for that particular release version (e.g. `1.8.1.RELEASE`).  A series of release versions progress from 1 or more milestones (usually only 1) through several Service Releases: `1.7.0.M1`, `1.7.0.RC1`, `1.7.0.RELEASE`, `1.7.1.RELEASE`, `1.7.2.RELEASE`, ..., `1.7.6.RELEASE`.
+
+Finally, every `major.minor` version also corresponds to a `Spring Data` (SD) Release Train.  The SD Release Trains are named after [famous computer scientists](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists).  This is particularly important to know for applications that use more than 1 [Spring Data](http://projects.spring.io/spring-data/) module, since it is convenient to import the SD Release Train BOM based on that name.  For example, to import all compatible SD modules for a particular SD Release Train, a developer only need include the following Maven dependency...
+
+```
+<dependencyManagement>
+  <dependency>
+    <groupId>org.springframework.data</groupId>
+    <artifactId>spring-data-releasetrain</artifactId>
+    <version>Hopper SR4</version>
+    <scope>import</scope>
+    <type>pom</type>
+  </dependency>
+</dependencyManagement>
+```
 
 Thanks!
