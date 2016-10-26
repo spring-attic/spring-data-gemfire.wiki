@@ -1,6 +1,6 @@
 Many people ask...
 
-> "What version of _Spring Data GemFire_ works with what version of _GemFire_?"
+> "What version of GemFire does _Spring Data GemFire_ depend on or pull in?"
 
 In the past, SDG (1.4 & earlier) tried to maintain backwards compatibility with multiple, simultaneous _GemFire_ versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
 
