@@ -43,4 +43,16 @@ Finally, every `major.minor` version also corresponds to a `Spring Data` (SD) Re
 </dependencyManagement>
 ```
 
+Here is an example of this exact dependency management declaration in _Spring Boot_, version [here](https://github.com/spring-projects/spring-boot/blob/v1.4.1.RELEASE/spring-boot-dependencies/pom.xml#L151), dependency management declaration [here](https://github.com/spring-projects/spring-boot/blob/v1.4.1.RELEASE/spring-boot-dependencies/pom.xml#L2165-L2171), used by _Spring Boot_ `1.4.1.RELEASE`.
+
+Then, it becomes a simple matter to define a SD module dependency...
+
+```
+<dependency>
+  <groupId>org.springramework.data</groupId>
+  <artifactId>spring-data-gemfire</artifactId>
+</dependency>
+
+No version required.
+
 Thanks!
