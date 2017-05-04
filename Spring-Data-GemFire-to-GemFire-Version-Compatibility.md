@@ -1,6 +1,6 @@
 Many people constantly ask...
 
-> "_What version of GemFire does _Spring Data GemFire_ depend on, pull in and support?_"
+> "_What version of Pivotal GemFire does _Spring Data GemFire_ depend on, pull in and support?_"
 
 In the past, _Spring Data GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous Pivotal GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.  At last, Pivotal GemFire significantly changed again between GemFire 8.x and 9.0, where GemFire was rebased on an open source core with Apache Geode. In 9.0, the package namespace changed from `com.gemstone.gemfire` to `org.apache.geode` and the JGroups membership protocol had to change in order to incorporate a JGroups compatible license with Apache for Apache Geode to graduate as a TLP.  All of this brings with it many challenges.
 
@@ -25,11 +25,11 @@ For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ ve
 | **2.0.x**           | **2.0.0.M2** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.0.M2/gradle.properties#L5) |
 
 
-NOTE: _Spring Data GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
+> NOTE: _Spring Data GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
 
-NOTE: _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that release series will work with _Spring Data GemFire_.
+> NOTE: _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that release series will work with _Spring Data GemFire_.
 
-TIP: For more details about _Spring Data_ (SD) Release Trains, see [here](https://github.com/spring-projects/spring-data-commons/wiki) (nav column to the right).
+> TIP: For more details about _Spring Data_ (SD) Release Trains, see [here](https://github.com/spring-projects/spring-data-commons/wiki) (nav column to the right).
 
 It should also be noted that SDG versions use the following versioning pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular `major.minor` version reaches final GA (e.g. `1.9.0.RELEASE`).  A Service Release consists primarily of minor enhancements and bug fixes for that particular `major.minor` version (e.g. `1.9.3.RELEASE`).
 
