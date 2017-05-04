@@ -1,14 +1,14 @@
-Many people ask...
+Many people constantly ask...
 
-> "What version of GemFire does _Spring Data GemFire_ depend on or pull in?"
+> "_What version of GemFire does _Spring Data GemFire_ depend on, pull in and support?_"
 
-In the past, _Spring Data GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.
+In the past, _Spring Data GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous Pivotal GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.  At last, Pivotal GemFire significantly changed again between GemFire 8.x and 9.0, where GemFire was rebased on an open source core with Apache Geode. In 9.0, the package namespace changed from `com.gemstone.gemfire` to `org.apache.geode` and the JGroups membership protocol had to change in order to incorporate a JGroups compatible license with Apache for Apache Geode to graduate as a TLP.  All of this brings with it many challenges.
 
-So, to avoid introducing smelly, complex code (e.g. Reflection) in SDG to maintain backwards compatibility between several simultaneous GemFire versions, SDG now fixes it's version of the GemFire driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
+Therefore, to avoid introducing smelly, complex code (e.g. Reflection) in SDG just to maintain backwards compatibility for several Pivotal GemFire versions simultaneously, SDG now fixes its version of the GemFire driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
 
-Generally, a person can determine the version of GemFire on which SDG depends simply by looking at the [gradle.properties](https://github.com/spring-projects/spring-data-gemfire/blob/master/gradle.properties#L5) file in the [source repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version of SDG (e.g. [1.8.4.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.4.RELEASE/gradle.properties#L4)).
+Generally, a developer can determine what version of Pivotal GemFire that SDG depends on simply by looking at the [Maven pom.xml](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.3.RELEASE/pom.xml#L18-L27) file in the [source code repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version/release of SDG (e.g. [1.9.3.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.3.RELEASE/pom.xml#L22)).
 
-However, for convenience, I have listed the SDG to _GemFire_ versions here...
+For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ versions supported here...
 
 | Spring Data GemFire | Latest        | SD Release Train | Spring Framework | GemFire |
 |---------------------|---------------|------------------|------------------|---------|
@@ -25,29 +25,31 @@ However, for convenience, I have listed the SDG to _GemFire_ versions here...
 | **2.0.x**           | **2.0.0.M2** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.0.M2/gradle.properties#L5) |
 
 
-> SDG versions in **bold** are still supported and maintained; all other versions have reached their EOL.
+NOTE: _Spring Data GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
 
-> For more details about SD Release Trains, see [here](https://github.com/spring-projects/spring-data-commons/wiki) (nav column to the right).
+NOTE: _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that release series will work with _Spring Data GemFire_.
 
-> _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that series will work with SDG.
+TIP: For more details about _Spring Data_ (SD) Release Trains, see [here](https://github.com/spring-projects/spring-data-commons/wiki) (nav column to the right).
 
-It should also be noted that SDG versions use the following pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular version reaches final GA (e.g. `1.8.0.RELEASE`).  A SR consists primarily of minor enhancements and bug fixes for that particular release version (e.g. `1.8.1.RELEASE`).  A series of release versions progress from 1 or more milestones (usually only 1) through several Service Releases: `1.7.0.M1`, `1.7.0.RC1`, `1.7.0.RELEASE`, `1.7.1.RELEASE`, `1.7.2.RELEASE`, ..., `1.7.6.RELEASE`.
+It should also be noted that SDG versions use the following versioning pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular `major.minor` version reaches final GA (e.g. `1.9.0.RELEASE`).  A Service Release consists primarily of minor enhancements and bug fixes for that particular `major.minor` version (e.g. `1.9.3.RELEASE`).
 
-Finally, every `major.minor` version also corresponds to a `Spring Data` (SD) Release Train.  The SD Release Trains are named after [famous computer scientists](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists).  This is particularly important to know for applications that use more than 1 [Spring Data](http://projects.spring.io/spring-data/) module, since it is convenient to import the SD Release Train BOM based on that name.  For example, to import all compatible SD modules for a particular SD Release Train, a developer only need include the following Maven dependency...
+In the beginning, a release series (i.e. a specific `major.minor` version) progress from 1 or more milestones (usually only 1) up through several Service Releases: `1.8.0.M1`, `1.8.0.RC1`, `1.8.0.RELEASE`, `1.8.1.RELEASE`, `1.8.2.RELEASE`, ..., `1.8.10.RELEASE`.
+
+Finally, every `major.minor` version also corresponds to a _Spring Data_ (SD) Release Train.  SD Release Trains are named after [famous computer scientists](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists).  This is particularly important to know for applications using more than 1 [Spring Data](http://projects.spring.io/spring-data/) module, since it is convenient to import the SD Release Train BOM based on that name.  For example, to import all compatible SD modules for a particular SD Release Train, a developer only need include the following Maven dependency...
 
 ```
 <dependencyManagement>
   <dependency>
     <groupId>org.springframework.data</groupId>
     <artifactId>spring-data-releasetrain</artifactId>
-    <version>Hopper SR4</version>
+    <version>Ingalls SR3</version>
     <scope>import</scope>
     <type>pom</type>
   </dependency>
 </dependencyManagement>
 ```
 
-Here is an example of this exact dependency management declaration in _Spring Boot_, version [here](https://github.com/spring-projects/spring-boot/blob/v1.4.1.RELEASE/spring-boot-dependencies/pom.xml#L151), dependency management declaration [here](https://github.com/spring-projects/spring-boot/blob/v1.4.1.RELEASE/spring-boot-dependencies/pom.xml#L2165-L2171), used by _Spring Boot_ `1.4.1.RELEASE`.
+Here is one example of this exact dependency management declaration in _Spring Boot_, version [here](https://github.com/spring-projects/spring-boot/blob/v1.5.3.RELEASE/spring-boot-dependencies/pom.xml#L158), dependency management declaration [here](https://github.com/spring-projects/spring-boot/blob/v1.5.3.RELEASE/spring-boot-dependencies/pom.xml#L2088-L2094), used by _Spring Boot_ `1.5.3.RELEASE`.
 
 Then, it becomes a simple matter to define a SD module dependency...
 
