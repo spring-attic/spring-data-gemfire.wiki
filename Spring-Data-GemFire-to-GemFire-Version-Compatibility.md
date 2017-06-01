@@ -22,7 +22,7 @@ For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ ve
 | 1.7.x           | 1.7.6.RELEASE | [Gosling](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Gosling) | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L4) |
 | **1.8.x**           | **1.8.10.RELEASE** | [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.10.RELEASE/gradle.properties#L5) |
 | **1.9.x**           | **1.9.3.RELEASE** | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) | 4.3.x.RELEASE     | [8.2.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.3.RELEASE/gradle.properties#L5) |
-| **2.0.x**           | **2.0.0.M2** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.0.M2/gradle.properties#L5) |
+| **2.0.x**           | **2.0.0.M3** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.0.2](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.0.M3/gradle.properties#L5) |
 
 
 > NOTE: _Spring Data GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
