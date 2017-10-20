@@ -33,7 +33,7 @@ For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ ve
 
 It should also be noted that SDG versions use the following versioning pattern: `major.minor.maint` where `maint`, or "maintenance", refers to a "Service Release".  Service Releases (SR) only occur after a particular `major.minor` version reaches final GA (e.g. `1.9.0.RELEASE`).  A Service Release consists primarily of minor enhancements and bug fixes for that particular `major.minor` version (e.g. `1.9.3.RELEASE`).
 
-In the beginning, a release series (i.e. a specific `major.minor` version) progress from 1 or more milestones (usually only 1) up through several Service Releases: `1.8.0.M1`, `1.8.0.RC1`, `1.8.0.RELEASE`, `1.8.1.RELEASE`, `1.8.2.RELEASE`, ..., `1.8.10.RELEASE`.
+In the beginning, a release series (i.e. a specific `major.minor` version) progress from 1 or more milestones (usually only 1) up through several Service Releases: `1.9.0.M1`, `1.9.0.RC1`, `1.9.0.RELEASE`, `1.9.1.RELEASE`, `1.9.2.RELEASE`, ..., `1.9.8.RELEASE`.
 
 Finally, every `major.minor` version also corresponds to a _Spring Data_ (SD) Release Train.  SD Release Trains are named after [famous computer scientists](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=famous%20computer%20scientists).  This is particularly important to know for applications using more than 1 [Spring Data](http://projects.spring.io/spring-data/) module, since it is convenient to import the SD Release Train BOM based on that name.  For example, to import all compatible SD modules for a particular SD Release Train, a developer only need include the following Maven dependency...
 
