@@ -42,7 +42,7 @@ Finally, every `major.minor` version also corresponds to a _Spring Data_ (SD) Re
   <dependency>
     <groupId>org.springframework.data</groupId>
     <artifactId>spring-data-releasetrain</artifactId>
-    <version>Ingalls SR3</version>
+    <version>Ingalls SR8</version>
     <scope>import</scope>
     <type>pom</type>
   </dependency>
