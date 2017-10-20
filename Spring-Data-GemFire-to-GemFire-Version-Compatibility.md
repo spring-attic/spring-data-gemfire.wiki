@@ -49,7 +49,7 @@ Finally, every `major.minor` version also corresponds to a _Spring Data_ (SD) Re
 </dependencyManagement>
 ```
 
-Here is one example of this exact dependency management declaration in _Spring Boot_, version [here](https://github.com/spring-projects/spring-boot/blob/v1.5.3.RELEASE/spring-boot-dependencies/pom.xml#L158), dependency management declaration [here](https://github.com/spring-projects/spring-boot/blob/v1.5.3.RELEASE/spring-boot-dependencies/pom.xml#L2088-L2094), used by _Spring Boot_ `1.5.3.RELEASE`.
+Here is one example of this exact dependency management declaration in _Spring Boot_, version [here](https://github.com/spring-projects/spring-boot/blob/v1.5.8.RELEASE/spring-boot-dependencies/pom.xml#L158), dependency management declaration [here](https://github.com/spring-projects/spring-boot/blob/v1.5.8.RELEASE/spring-boot-dependencies/pom.xml#L2480-L2486), used by _Spring Boot_ `1.5.3.RELEASE`.
 
 Then, it becomes a simple matter to define a SD module dependency...
 
