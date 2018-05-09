@@ -1,17 +1,17 @@
 Many people constantly ask...
 
-> "_What version of Pivotal GemFire does _Spring Data GemFire_ depend on, pull in and support?_"
+> "_What version of Pivotal GemFire does _Spring Data for Pivotal GemFire_ depend on, pull in and support?_"
 
-In the past, _Spring Data GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous Pivotal GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.  At last, Pivotal GemFire significantly changed again between GemFire 8.x and 9.0, where GemFire was rebased on an open source core with Apache Geode. In 9.0, the package namespace changed from `com.gemstone.gemfire` to `org.apache.geode` and the JGroups membership protocol had to change in order to incorporate a JGroups compatible license with Apache for Apache Geode to graduate as a TLP.  All of this brings with it many challenges.
+In the past, _Spring Data for Pivotal GemFire_ (SDG) 1.4 & earlier tried to maintain backwards compatibility with multiple, simultaneous Pivotal GemFire versions (e.g. 6.5.x, 6.6.x, 7.x, etc).  However, this quickly became unmanageable as Pivotal GemFire introduced many interface breaking changes, particularly between 6.x and 7.0, again between 7.0 and 8, and even between 8.0 and 8.1.  At last, Pivotal GemFire significantly changed again between GemFire 8.x and 9.0, where Pivotal GemFire was rebased on an open source core with Apache Geode. In 9.0, the package namespace changed from `com.gemstone.gemfire` to `org.apache.geode` and the JGroups membership protocol had to change in order to incorporate a JGroups compatible license with Apache for Apache Geode to graduate as a TLP.  All of this brings with it many challenges.
 
-Therefore, to avoid introducing smelly, complex code (e.g. Reflection) in SDG just to maintain backwards compatibility for several Pivotal GemFire versions simultaneously, SDG now fixes its version of the GemFire driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
+Therefore, to avoid introducing smelly, complex code (e.g. Reflection) in SDG just to maintain backwards compatibility for several Pivotal GemFire versions simultaneously, SDG now fixes its version of the Pivotal GemFire driver on a single version.  This is consistent with how all SD modules (e.g. SD MongoDB) currently work in the [Spring Data project portfolio](http://projects.spring.io/spring-data/).
 
 Generally, a developer can determine what version of Pivotal GemFire that SDG depends on simply by looking at the [Maven pom.xml](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.3.RELEASE/pom.xml#L18-L27) file in the [source code repository](https://github.com/spring-projects/spring-data-gemfire) for a particular version/release of SDG (e.g. [1.9.3.RELEASE](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.3.RELEASE/pom.xml#L22)).
 
-For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ versions supported here...
+For convenience, I have listed the _Spring Data for Pivotal GemFire_ to _Pivotal GemFire_ versions supported here...
 
-| Spring Data GemFire | Latest        | SD Release Train | Spring Framework | GemFire |
-|---------------------|---------------|------------------|------------------|---------|
+| Spring Data GemFire | Latest        | SD Release Train | Spring Framework | Pivotal GemFire |
+|---------------------|---------------|------------------|------------------|-----------------|
 | 1.0.x               | 1.0.1.RELEASE | NA               | 3.0.x.RELEASE    | [6.5.1.4](https://github.com/spring-projects/spring-data-gemfire/blob/1.0.x/pom.xml#L118) |
 | 1.1.x               | 1.1.2.RELEASE | NA               | 3.1.x.RELEASE    | [6.6.3](https://github.com/spring-projects/spring-data-gemfire/blob/1.1.x/gradle.properties#L9) |
 | 1.2.x               | 1.2.2.RELEASE | NA               | 3.1.x.RELEASE    | [7.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.2.x/gradle.properties#L3) |
@@ -26,7 +26,7 @@ For convenience, I have listed the _Spring Data GemFire_ to _Pivotal GemFire_ ve
 | **2.1.x**           | **2.1.0.M2** | [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) | 5.0.x.RELEASE     | [9.5.0](https://github.com/spring-projects/spring-data-gemfire/blob/master/pom.xml#L25) |
 
 
-> NOTE: _Spring Data GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
+> NOTE: _Spring Data for Pivotal GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
 
 > NOTE: _Spring Framework_ versions ending in 'x' (e.g. 4.2.x) indicate that any valid service release (e.g. 4.2.1, 4.2.2, ... 4.2.8) in that release series will work with _Spring Data GemFire_.
 
@@ -43,7 +43,7 @@ Finally, every `major.minor` version also corresponds to a _Spring Data_ (SD) Re
   <dependency>
     <groupId>org.springframework.data</groupId>
     <artifactId>spring-data-releasetrain</artifactId>
-    <version>Ingalls SR8</version>
+    <version>Ingalls SR12</version>
     <scope>import</scope>
     <type>pom</type>
   </dependency>
