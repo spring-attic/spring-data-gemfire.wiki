@@ -21,8 +21,8 @@ For convenience, I have listed the _Spring Data for Pivotal GemFire_ to _Pivotal
 | 1.6.x               | 1.6.2.RELEASE    | [Fowler](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Fowler) | 4.0.x.RELEASE | [8.0.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.6.x/gradle.properties#L3) |
 | 1.7.x           | 1.7.6.RELEASE | [Gosling](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Gosling) | 4.1.x.RELEASE | [8.1.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.7.x/gradle.properties#L4) |
 | 1.8.x           | 1.8.11.RELEASE | [Hopper](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Hopper) | 4.2.x.RELEASE     | [8.2.0](https://github.com/spring-projects/spring-data-gemfire/blob/1.8.11.RELEASE/pom.xml#L22) |
-| **1.9.x**           | **1.9.14.RELEASE** | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) | 4.3.x.RELEASE     | [8.2.11](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.14.RELEASE/pom.xml#L22) |
-| **2.0.x**           | **2.0.9.RELEASE** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.1.1](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.9.RELEASE/pom.xml#L25) |
+| **1.9.x**           | **1.9.15.RELEASE** | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) | 4.3.x.RELEASE     | [8.2.11](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.15.RELEASE/pom.xml#L22) |
+| **2.0.x**           | **2.0.10.RELEASE** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.1.1](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.10.RELEASE/pom.xml#L25) |
 | **2.1.x**           | **2.1.0.RC2** | [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) | 5.0.x.RELEASE     | [9.5.1](https://github.com/spring-projects/spring-data-gemfire/blob/master/pom.xml#L25) |
 
 
