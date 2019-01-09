@@ -24,6 +24,7 @@ For convenience, I have listed the _Spring Data for Pivotal GemFire_ to _Pivotal
 | **1.9.x**           | **1.9.17.RELEASE** | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) | 4.3.x.RELEASE     | [8.2.12](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.17.RELEASE/pom.xml#L22) |
 | **2.0.x**           | **2.0.12.RELEASE** | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.1.1](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.12.RELEASE/pom.xml#L25) |
 | **2.1.x**           | **2.1.3.RELEASE** | [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) | 5.1.x.RELEASE     | [9.5.2](https://github.com/spring-projects/spring-data-gemfire/blob/2.1.3.RELEASE/pom.xml#L25) |
+| **2.2.x**           | **2.2.0.M1** | [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) | 5.1.x.RELEASE | [9.6.0](https://github.com/spring-projects/spring-data-gemfire/blob/2.2.0.M1/pom.xml#L25) |
 | **2.2.x**           | **2.2.0.BUILD-SNAPSHOT** | [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) | 5.1.x.RELEASE | [9.7.0](https://github.com/spring-projects/spring-data-gemfire/blob/master/pom.xml#L25) |
 
 
