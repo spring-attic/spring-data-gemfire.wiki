@@ -1,1 +1,1 @@
-Welcome to the spring-gemfire wiki!
+Welcome to the _Spring Data for Apache Geode & Pivotal GemFire_ Wiki!
