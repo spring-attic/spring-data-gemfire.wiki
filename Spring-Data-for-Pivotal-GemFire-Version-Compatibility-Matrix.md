@@ -24,8 +24,8 @@ For convenience, I have listed the _Spring Data for Pivotal GemFire_ to _Pivotal
 | 1.9.x           | 1.9.22.RELEASE | [Ingalls](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ingalls) | 4.3.x.RELEASE     | [8.2.13](https://github.com/spring-projects/spring-data-gemfire/blob/1.9.22.RELEASE/pom.xml#L25) |
 | 2.0.x           | 2.0.14.RELEASE | [Kay](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Kay) | 5.0.x.RELEASE     | [9.1.1](https://github.com/spring-projects/spring-data-gemfire/blob/2.0.14.RELEASE/pom.xml#L25) |
 | **2.1.x**           | **2.1.16.RELEASE** | [Lovelace](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Lovelace) | 5.1.x.RELEASE     | [9.5.4](https://github.com/spring-projects/spring-data-gemfire/blob/2.1.16.RELEASE/pom.xml#L25) |
-| **2.2.x**           | **2.2.6.RELEASE** | [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) | 5.2.x.RELEASE | [9.8.7](https://github.com/spring-projects/spring-data-gemfire/blob/2.2.4.RELEASE/pom.xml#L25) |
-| **2.3.x**           | **2.3.0.RC1** | [Neumann](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann) | 5.2.x.RELEASE | [9.10.0](https://github.com/spring-projects/spring-data-geode/blob/master/spring-data-gemfire/pom.xml#L22) |
+| **2.2.x**           | **2.2.6.RELEASE** | [Moore](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore) | 5.2.x.RELEASE | [9.8.7](https://github.com/spring-projects/spring-data-gemfire/blob/2.2.6.RELEASE/pom.xml#L25) |
+| **2.3.x**           | **2.3.0.RC1** | [Neumann](https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann) | 5.2.x.RELEASE | [9.10.0](https://github.com/spring-projects/spring-data-geode/blob/2.3.0.RC1/spring-data-gemfire/pom.xml#L22) |
 
 
 > NOTE: _Spring Data for Pivotal GemFire_ versions in **bold** are still maintained and supported; all other versions have reached their EOL.
